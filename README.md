@@ -2,8 +2,8 @@
 
 Decision frameworks, readiness checklists, build-vs.-buy rubrics, and a **TCO & Token Cost Estimator** for Data & AI leaders moving from isolated demos to governed production.
 
-> 📺 **Watch the Walkthrough:** [YouTube Channel](https://www.youtube.com/@telexhere)  
-> 📝 **Portal:** [telex.here](https://telex.here)
+<!-- > 📺 **Watch the Walkthrough:** [YouTube Channel](https://www.youtube.com/@telexhere) -->
+> 📝 **Portal:** [telex.here](https://telex.here/articles/ai-analytics-playbook-guide)
 
 ---
 
